@@ -1,0 +1,19 @@
+node_modules/
+
+# Cypress
+cypress/screenshots/
+cypress/videos/
+
+# Logs
+npm-debug.log*
+jsonlogs/
+
+# Variáveis de ambiente
+.env
+.env.*
+!.env.example
+
+# Editor e sistema operacional
+.vscode/
+.DS_Store
+Thumbs.db
