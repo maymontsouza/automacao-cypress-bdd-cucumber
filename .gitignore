@@ -4,9 +4,10 @@ node_modules/
 cypress/screenshots/
 cypress/videos/
 
-# Logs
-npm-debug.log*
+# Relatórios e logs gerados pelos testes
+cucumber-report.html
 jsonlogs/
+npm-debug.log*
 
 # Variáveis de ambiente
 .env
