@@ -21,7 +21,7 @@ jobs:
       - name: Configurar Node.js
         uses: actions/setup-node@v5
         with:
-          node-version: '20.19.0'
+          node-version: '24.23.0'
           cache: 'npm'
 
       - name: Instalar dependências
@@ -31,7 +31,7 @@ jobs:
         run: npx cypress verify
 
       - name: Executar testes E2E
-        run: npx cypress run --browser electron
+        run: npx cypress run --browser chrome
 
       - name: Salvar evidências
         if: always()
