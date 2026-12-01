@@ -26,8 +26,9 @@ When('clico para adicionar produto ao carrinho de compras', () => {
 
 When('clico para remover produto do carrinho de compras', () => {
     get_and_click_button('.shopping_cart_link');
-    get_and_click_button('[data-test="remove-sauce-labs-backpack"]')
-    cy.wait(1000);
+    get_and_click_button('[data-test="remove-sauce-labs-backpack"]');
+
+    cy.get('.cart_item').should('have.length', 3);
 })
 
 Then('clico para realizar checkout confirmando os dados e finalizo a compra', () => {
@@ -49,9 +50,5 @@ Then('clico para realizar checkout confirmando os dados e finalizo a compra', ()
     get_and_click_button('[data-test="finish"]');
 
     is_visible_generic('.complete-header');
-    have_text_generic('.complete-header', 'THANK YOU FOR YOUR ORDER');
-})
-
-Cypress.on('uncaught:exception', (err, runnable) => {
-    return false
+    have_text_generic('.complete-header', 'Thank you for your order!');
 })
