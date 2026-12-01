@@ -3,10 +3,11 @@
 Funcionalidade: Realizar compra
 
     @realizar_compra
-    Cenário: Realizar compra adicionando quatro produtos ao carrinho, removendo um produto do carrinho e finalizando a compra
+    Cenário: Finalizar compra removendo um produto
         Dado que estou na tela de produtos
-        Quando clico para adicionar produto ao carrinho de compras
-        Quando clico para remover produto do carrinho de compras
-        Então clico para realizar checkout confirmando os dados e finalizo a compra
+        Quando adiciono quatro produtos ao carrinho
+        E removo um produto do carrinho
+        E finalizo a compra
+        Então visualizo a confirmação do pedido
 
 
