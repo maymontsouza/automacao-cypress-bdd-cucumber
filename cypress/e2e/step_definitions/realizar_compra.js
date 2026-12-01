@@ -2,14 +2,14 @@ import { Given, When, Then } from "@badeball/cypress-cucumber-preprocessor";
 require('@cypress/xpath');
 import { get_and_click_button, get_field_and_type, have_text_generic, is_visible_generic, login, validate_container_page } from "../../support/commands";
 
-before(() => {
-    login();
-})
+
 
 Given('que estou na tela de produtos', () => {
+    login();
+
     is_visible_generic('.title');
     validate_container_page(':nth-child(2) > :nth-child(1) > #inventory_container');
-})
+});
 
 When('adiciono quatro produtos ao carrinho', () => {
     const products_to_buy = [
